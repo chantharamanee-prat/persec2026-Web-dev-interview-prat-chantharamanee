@@ -1,0 +1,27 @@
+{
+  "name": "persec2026-web-dev-interview-prat-chantharamanee",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Persec 2026 Pre-Interview Web Developer — solutions in TypeScript",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:q1": "vitest run 01-",
+    "test:q2": "vitest run 02-",
+    "test:q3": "vitest run 03-",
+    "test:q4": "vitest run 04-",
+    "test:q5": "vitest run 05-",
+    "test:q6": "vitest run 06-",
+    "test:coverage": "vitest run --coverage",
+    "typecheck": "tsc --noEmit",
+    "demo": "tsx"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@vitest/coverage-v8": "^5.1.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
